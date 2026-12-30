@@ -11,7 +11,7 @@ class PokemonTest extends TestCase
         $raw = ['name' => 'pikachu', 'sprites' => ['front_default' => 'p.png'],
                 'stats' => [['base_stat' => 35], ['base_stat' => 55]]];
 
-        $this->assertSame(['name' => 'Pikachu', 'image' => 'p.png', 'power' => 91], Pokemon::summarize($raw));
+        $this->assertSame(['name' => 'Pikachu', 'image' => 'p.png', 'power' => 90], Pokemon::summarize($raw));
     }
 
     public function test_summarize_rejects_an_unknown_pokemon(): void

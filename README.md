@@ -6,7 +6,7 @@
 
 ## Red run (not deployed)
 
-PASTE-RED-RUN-LINK
+https://github.com/hanaCizmic/web-lab13-pokemon/actions/runs/52771447936
 
 ## Run it locally
 
