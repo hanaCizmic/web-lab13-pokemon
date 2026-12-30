@@ -1,10 +1,8 @@
 # Pokémon Battle
 
-![CI](https://github.com/USERNAME/web-lab13-pokemon/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/hanaCizmic/web-lab13-pokemon/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://YOUR-APP.up.railway.app
-
-Pick two Pokémon; the one with the higher total base stats wins. Data from [PokéAPI](https://pokeapi.co/).
+**Live:** https://web-lab13-pokemon-production.up.railway.app
 
 ## Red run (not deployed)
 
